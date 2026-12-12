@@ -1,0 +1,5 @@
+# Veri seti ve Random Forest
+
+[dataset/build.py](../ns-3-dev/scratch/handover-digital-twin/dataset/build.py) içindeki generate ve candidate_features, PHY/grid/PRB’den karar anında bilinen en çok üç adayı üretir. S ve C karar anında sabit. yₕ=P_C(t+h)−P_S(t+h), h=100/200/500 ms. Gelecek ham çift yalnız etiket yoluna girer. Çıktılar Parquet ve coverage.json, bağımsız bölme manifesti campaign.tsv. Temel model hız, serving/aday RSRP, fark, 20/40/100 ms geçmiş ve 20 ms değişim girdileri kullanır; tam liste BASE. EXTRA yük, yön, yaş ve eksik maskeleri ekler. Canlı temel RF’nin yük girdisi yoktur. Yük PRB politikalarında karara girer.
+
+[train.py](../ns-3-dev/scratch/handover-digital-twin/dataset/train.py) train ve metrics ile 48 ağaçlık varsayılan model, Persistence ve tahmin raporu oluşturur. [Holdout](../ns-3-dev/scratch/handover-digital-twin/dataset/evaluate_holdout.py) yeniden eğitim yapmadan değerlendirir. Bağımsız 30 s, 208.500 geçerli 200 ms hedefi, MAE 6,871→6,401 dB. Eşik recall ve politika etkinliği ayrı. GRU/XGBoost ve çoklu yaş genellemesi açık. [Komutlar ve arşiv](../DEMO.md)

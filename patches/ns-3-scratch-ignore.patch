@@ -1,0 +1,11 @@
+diff --git a/scratch/.gitignore b/scratch/.gitignore
+index 64892bf..ed63a67 100644
+--- a/scratch/.gitignore
++++ b/scratch/.gitignore
+@@ -6,3 +6,6 @@
+ !subdir/
+ !scratch-simulator.cc
+ !CMakeLists.txt
++
++!handover-digital-twin/
++/handover-digital-twin/results/

@@ -1,0 +1,95 @@
+{
+  "run": "<ÖZGÜN_PROJE>/ns-3-dev/scratch/handover-digital-twin/results/long-live-fixed.3KPDnN/10s-a3",
+  "command": {
+    "decision_id": "8",
+    "observation_id": "113",
+    "time_ns": "2260000000",
+    "apply_time_ns": "2260000000",
+    "imsi": "45",
+    "source_cell": "12",
+    "target_cell": "1"
+  },
+  "decision_evidence": {
+    "observation_id": "113",
+    "time_ns": "2260000000",
+    "imsi": "45",
+    "source_cell": "12",
+    "candidate_cell": "1",
+    "connected": "1",
+    "pending": "0",
+    "current_delta_db": "12.447193881299995",
+    "predicted_delta_200_db": "",
+    "serving_prb": "0.027403846153846154",
+    "candidate_prb": "0.7332817935833011",
+    "serving_age_ms": "20.0",
+    "candidate_age_ms": "20.0",
+    "reason": "trigger",
+    "forecast_bonus_db": "0",
+    "selected": "1"
+  },
+  "simulator_events": [
+    {
+      "decision_id": "8",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2260000000",
+      "imsi": "45",
+      "source_cell": "12",
+      "target_cell": "1",
+      "event": "applied",
+      "detail": "",
+      "trace_cell": "",
+      "ue_cell": "12",
+      "ue_rnti": "3",
+      "ue_state": "CONNECTED_NORMALLY",
+      "since_applied_ns": "0",
+      "since_start_ns": ""
+    },
+    {
+      "decision_id": "8",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2260000161",
+      "imsi": "45",
+      "source_cell": "12",
+      "target_cell": "1",
+      "event": "started",
+      "detail": "ue_rrc",
+      "trace_cell": "12",
+      "ue_cell": "12",
+      "ue_rnti": "3",
+      "ue_state": "CONNECTED_HANDOVER",
+      "since_applied_ns": "161",
+      "since_start_ns": "0"
+    },
+    {
+      "decision_id": "8",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2263535713",
+      "imsi": "45",
+      "source_cell": "12",
+      "target_cell": "1",
+      "event": "completed",
+      "detail": "ue_rrc",
+      "trace_cell": "1",
+      "ue_cell": "1",
+      "ue_rnti": "6",
+      "ue_state": "CONNECTED_NORMALLY",
+      "since_applied_ns": "3535713",
+      "since_start_ns": "3535552"
+    }
+  ],
+  "ipc_status": "ok",
+  "wall_monotonic_ns": {
+    "send_wall_ns": 146434569636431,
+    "response_wall_ns": 146434580120356,
+    "observed_wall_ns": 146434569829194,
+    "reply_wall_ns": 146434580065879
+  },
+  "measured_wall_stage_ns": {
+    "observation_transfer_ns": 192763,
+    "feature_ns": 9063276,
+    "model_ns": 0,
+    "decision_ns": 1113205,
+    "response_transfer_ns": 54477
+  },
+  "rf_batch_size": 0
+}

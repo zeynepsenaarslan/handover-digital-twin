@@ -1,0 +1,124 @@
+{
+  "eval_start_s": 2.0,
+  "duration_s": 30.0,
+  "ipc": {
+    "ok": 1499
+  },
+  "commands": 797,
+  "external_events": {
+    "applied": 797,
+    "started": 797,
+    "completed": 797
+  },
+  "commands_with_failure_trace": 0,
+  "connected_ues": 50,
+  "connected_before_eval": 50,
+  "first_connection_latest_sim_ms": 18.535713,
+  "simulator_resource_summary": {
+    "measurement_ms": "20",
+    "wall_seconds": "1999.37",
+    "peak_rss_kib": "296564",
+    "measurements": "1573950",
+    "neighbor_measurements": "1499003",
+    "neighbor_fraction": "0.952383",
+    "connected_ues": "50",
+    "flows": "50",
+    "receiving_flows": "50",
+    "ho_start": "797",
+    "ho_success": "797",
+    "ho_error": "0",
+    "min_route_distance_m": "10.0191"
+  },
+  "starts": 797,
+  "successes": 797,
+  "ue_failure_events": 0,
+  "ping_pongs": 159,
+  "observed_completed_stays_le_1s": 439,
+  "stays_right_censored_at_stop": 20,
+  "nearest_site_crossings": 80,
+  "ues_crossing": 27,
+  "geometric_los_samples": {
+    "LOS": 1268769,
+    "NLOS": 201231
+  },
+  "geometric_los_transitions": 1837,
+  "route_length_m": {
+    "n": 50,
+    "median": 397.1593952774491,
+    "p95": 530.2775149155921
+  },
+  "evaluation_goodput_mbps": 71.34514285714286,
+  "packet_delay_ms": {
+    "n": 208090,
+    "median": 9.236596,
+    "p95": 153.9313271
+  },
+  "allocated_prb_ratio_by_cell": {
+    "1": 0.531219806574467,
+    "2": 0.4577625183242034,
+    "3": 0.4821521527799555,
+    "4": 0.46204866803036676,
+    "5": 0.4204095931102107,
+    "6": 0.684682284658937,
+    "7": 0.07787907398571249,
+    "8": 0.23564778232040404,
+    "9": 0.53281663452568,
+    "10": 0.08327651056903417,
+    "11": 0.3827498928923184,
+    "12": 0.3604226814929156,
+    "13": 0.20191874687618044,
+    "14": 0.6431928590588025,
+    "15": 0.18692759099192482,
+    "16": 0.4037413917154898,
+    "17": 0.2853428826869015,
+    "18": 0.05330919606196898,
+    "19": 0.517382519755827,
+    "20": 0.44345863454573786,
+    "21": 0.15231573659466308
+  },
+  "total_tx_packets": 312430,
+  "total_undelivered_at_stop": 92767,
+  "timing": {
+    "observation_transfer_ms": {
+      "n": 1400,
+      "median": 0.191576,
+      "p95": 0.22468354999999998
+    },
+    "feature_ms": {
+      "n": 1400,
+      "median": 9.7192325,
+      "p95": 10.834350749999999
+    },
+    "decision_ms": {
+      "n": 1400,
+      "median": 0.9382874999999999,
+      "p95": 1.1228204000000002
+    },
+    "response_transfer_ms": {
+      "n": 1400,
+      "median": 0.058039,
+      "p95": 0.22802225
+    },
+    "serving_age_ms": {
+      "n": 763,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "candidate_age_ms": {
+      "n": 763,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "scheduled_application_sim_ms": {
+      "n": 797,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "handover_sim_ms": {
+      "n": 797,
+      "median": 3.535552,
+      "p95": 3.535552
+    }
+  },
+  "run_file_bytes": 691360152
+}

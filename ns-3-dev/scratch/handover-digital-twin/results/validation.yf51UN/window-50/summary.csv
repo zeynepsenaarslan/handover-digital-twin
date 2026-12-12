@@ -1,0 +1,2 @@
+measurement_ms,wall_seconds,peak_rss_kib,measurements,neighbor_measurements,neighbor_fraction,connected_ues,flows,receiving_flows,ho_start,ho_success,ho_error,min_route_distance_m
+50,20.3474,180488,6650,5700,0.857143,50,50,50,13,13,0,18.0251

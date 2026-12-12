@@ -1,0 +1,13 @@
+family	split	seed
+reference	train	101
+buildings	train	104
+uneven	validation	108
+combined	test	112
+reference	validation	102
+reference	test	103
+buildings	validation	105
+buildings	test	106
+uneven	train	107
+uneven	test	109
+combined	train	110
+combined	validation	111

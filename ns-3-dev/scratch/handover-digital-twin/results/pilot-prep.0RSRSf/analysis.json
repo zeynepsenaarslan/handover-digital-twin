@@ -1,0 +1,734 @@
+{
+  "load-12": {
+    "seconds": 41.1091,
+    "rss_mib": 177.14453125,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 50,
+    "accepted_tx_bytes": 3242400,
+    "rx_bytes": 2655600,
+    "end_delivery_pct": 81.90229459659511,
+    "nominal_dl_bps": 40000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3676,
+      "grid.csv": 2045717,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 447560,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 579301,
+      "ping-pong.csv": 73,
+      "traffic.csv": 929,
+      "packet-rx.csv": 97549,
+      "measurements.csv": 1777223
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 52.93650793650794,
+      "cells_pct": {
+        "1": 89.86111111111111,
+        "2": 13.222222222222221,
+        "3": 37.898148148148145,
+        "4": 19.074074074074073,
+        "5": 36.907407407407405,
+        "6": 87.42592592592592,
+        "7": 86.16666666666667
+      }
+    },
+    "serving_rsrp_dbm": -90.3311415544,
+    "serving_rsrq_db": -11.276449232449998,
+    "neighbor_rsrp_dbm": -120.356424619,
+    "sinr_db": 0.256154882262,
+    "sinr_samples": 8126,
+    "est_30_wall_s": 1541.5912499999997,
+    "est_30_csv_bytes": 185834700.0,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "load-2.5": {
+    "seconds": 78.8187,
+    "rss_mib": 181.01171875,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 45,
+    "accepted_tx_bytes": 15600000,
+    "rx_bytes": 8985600,
+    "end_delivery_pct": 57.6,
+    "nominal_dl_bps": 192000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3927,
+      "grid.csv": 2045803,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 442883,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 1672895,
+      "ping-pong.csv": 73,
+      "traffic.csv": 990,
+      "packet-rx.csv": 337192,
+      "measurements.csv": 1777320
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 95.0436507936508,
+      "cells_pct": {
+        "1": 98.92592592592592,
+        "2": 79.0,
+        "3": 99.46296296296296,
+        "4": 100.0,
+        "5": 100.0,
+        "6": 90.97222222222223,
+        "7": 96.94444444444444
+      }
+    },
+    "serving_rsrp_dbm": -92.87166349435,
+    "serving_rsrq_db": -11.3146883784,
+    "neighbor_rsrp_dbm": -120.123596084,
+    "sinr_db": 5.75646736629,
+    "sinr_samples": 23665,
+    "est_30_wall_s": 2955.70125,
+    "est_30_csv_bytes": 235674262.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "load-40": {
+    "seconds": 15.1539,
+    "rss_mib": 175.0078125,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 50,
+    "accepted_tx_bytes": 967200,
+    "rx_bytes": 948000,
+    "end_delivery_pct": 98.01488833746899,
+    "nominal_dl_bps": 12000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3275,
+      "grid.csv": 2045734,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 421708,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 116560,
+      "ping-pong.csv": 73,
+      "traffic.csv": 930,
+      "packet-rx.csv": 34362,
+      "measurements.csv": 1777262
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 9.936507936507937,
+      "cells_pct": {
+        "1": 35.51851851851852,
+        "2": 2.935185185185185,
+        "3": 8.416666666666666,
+        "4": 4.046296296296297,
+        "5": 7.287037037037037,
+        "6": 5.083333333333333,
+        "7": 6.268518518518518
+      }
+    },
+    "serving_rsrp_dbm": -94.5885170576,
+    "serving_rsrq_db": -11.382809949799999,
+    "neighbor_rsrp_dbm": -119.975713792,
+    "sinr_db": 13.6246595775,
+    "sinr_samples": 1165,
+    "est_30_wall_s": 568.27125,
+    "est_30_csv_bytes": 165130050.0,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "load-5": {
+    "seconds": 77.5601,
+    "rss_mib": 180.2890625,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 46,
+    "accepted_tx_bytes": 7800000,
+    "rx_bytes": 4896000,
+    "end_delivery_pct": 62.76923076923077,
+    "nominal_dl_bps": 96000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3897,
+      "grid.csv": 2045784,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 439322,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 1396882,
+      "ping-pong.csv": 73,
+      "traffic.csv": 990,
+      "packet-rx.csv": 182106,
+      "measurements.csv": 1777312
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 93.51851851851852,
+      "cells_pct": {
+        "1": 97.23148148148148,
+        "2": 68.68518518518519,
+        "3": 98.14814814814815,
+        "4": 99.82407407407408,
+        "5": 100.0,
+        "6": 92.53703703703704,
+        "7": 98.20370370370371
+      }
+    },
+    "serving_rsrp_dbm": -92.4166224013,
+    "serving_rsrq_db": -12.0199327848,
+    "neighbor_rsrp_dbm": -120.34381102699999,
+    "sinr_db": 0.578016892997,
+    "sinr_samples": 20072,
+    "est_30_wall_s": 2908.5037500000003,
+    "est_30_csv_bytes": 219372375.0,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "load-7.5": {
+    "seconds": 62.8754,
+    "rss_mib": 179.26953125,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 47,
+    "accepted_tx_bytes": 5190000,
+    "rx_bytes": 3735600,
+    "end_delivery_pct": 71.97687861271676,
+    "nominal_dl_bps": 64000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3727,
+      "grid.csv": 2045629,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 443411,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 1052385,
+      "ping-pong.csv": 73,
+      "traffic.csv": 990,
+      "packet-rx.csv": 138178,
+      "measurements.csv": 1777160
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 81.03439153439153,
+      "cells_pct": {
+        "1": 91.88888888888889,
+        "2": 20.444444444444443,
+        "3": 97.69444444444444,
+        "4": 98.99074074074075,
+        "5": 95.41666666666667,
+        "6": 86.27777777777777,
+        "7": 76.52777777777777
+      }
+    },
+    "serving_rsrp_dbm": -91.9521583186,
+    "serving_rsrq_db": -11.3720160361,
+    "neighbor_rsrp_dbm": -119.99214037,
+    "sinr_db": 0.0627933925291,
+    "sinr_samples": 14462,
+    "est_30_wall_s": 2357.8275,
+    "est_30_csv_bytes": 204941887.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "buildings": {
+    "seconds": 76.1548,
+    "rss_mib": 135.61328125,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 46,
+    "accepted_tx_bytes": 7800000,
+    "rx_bytes": 3957600,
+    "end_delivery_pct": 50.738461538461536,
+    "nominal_dl_bps": 96000000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3933,
+      "buildings.csv": 107,
+      "grid.csv": 2045709,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 440905,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 1789479,
+      "ping-pong.csv": 73,
+      "los-state.csv": 291327,
+      "traffic.csv": 983,
+      "packet-rx.csv": 147726,
+      "measurements.csv": 1777221
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 96.24338624338624,
+      "cells_pct": {
+        "1": 93.82407407407408,
+        "2": 93.87037037037037,
+        "3": 99.52777777777777,
+        "4": 99.31481481481481,
+        "5": 99.78703703703704,
+        "6": 97.19444444444444,
+        "7": 90.18518518518519
+      }
+    },
+    "serving_rsrp_dbm": -84.66330560955001,
+    "serving_rsrq_db": -13.13178713725,
+    "neighbor_rsrp_dbm": -100.84938949100001,
+    "sinr_db": 1.075595135585,
+    "sinr_samples": 25746,
+    "est_30_wall_s": 2855.8049999999994,
+    "est_30_csv_bytes": 243788512.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "uneven": {
+    "seconds": 46.6264,
+    "rss_mib": 178.640625,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 49,
+    "accepted_tx_bytes": 9159600,
+    "rx_bytes": 5006400,
+    "end_delivery_pct": 54.65740862046378,
+    "nominal_dl_bps": 112800000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3680,
+      "grid.csv": 2045793,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 443643,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 761772,
+      "ping-pong.csv": 73,
+      "traffic.csv": 947,
+      "packet-rx.csv": 186694,
+      "measurements.csv": 1777311
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 72.1362433862434,
+      "cells_pct": {
+        "1": 94.08333333333333,
+        "2": 96.43518518518519,
+        "3": 80.12962962962963,
+        "4": 36.898148148148145,
+        "5": 62.648148148148145,
+        "6": 61.916666666666664,
+        "7": 72.8425925925926
+      }
+    },
+    "serving_rsrp_dbm": -92.0277733325,
+    "serving_rsrq_db": -11.162751755599999,
+    "neighbor_rsrp_dbm": -120.6045084535,
+    "sinr_db": 4.15953340806,
+    "sinr_samples": 11764,
+    "est_30_wall_s": 1748.4899999999998,
+    "est_30_csv_bytes": 195880387.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "combined": {
+    "seconds": 45.5374,
+    "rss_mib": 132.52734375,
+    "measurements": 13650,
+    "connected": 50,
+    "rx_flows": 47,
+    "accepted_tx_bytes": 9159600,
+    "rx_bytes": 2685600,
+    "end_delivery_pct": 29.32005764443862,
+    "nominal_dl_bps": 112800000.0,
+    "handover_starts": 0,
+    "warmup_handover_starts": 0,
+    "evaluation_handover_starts": 0,
+    "files": {
+      "traffic-demand.csv": 2057,
+      "connections.csv": 823,
+      "cells.csv": 211,
+      "handover-duration.csv": 57,
+      "qos.csv": 3642,
+      "buildings.csv": 107,
+      "grid.csv": 2045772,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 444720,
+      "handover-success.csv": 23,
+      "handover-start.csv": 42,
+      "summary.csv": 241,
+      "rrc-measurements.csv": 87,
+      "dl-sinr.csv": 789481,
+      "ping-pong.csv": 73,
+      "los-state.csv": 291327,
+      "traffic.csv": 935,
+      "packet-rx.csv": 100644,
+      "measurements.csv": 1777309
+    },
+    "grid_rows": 13650,
+    "load": {
+      "pooled_pct": 72.25925925925925,
+      "cells_pct": {
+        "1": 87.05555555555556,
+        "2": 96.80555555555556,
+        "3": 84.98148148148148,
+        "4": 60.77777777777778,
+        "5": 78.83333333333333,
+        "6": 70.48148148148148,
+        "7": 26.87962962962963
+      }
+    },
+    "serving_rsrp_dbm": -85.44488805165,
+    "serving_rsrq_db": -13.8938266541,
+    "neighbor_rsrp_dbm": -99.40805150065,
+    "sinr_db": -2.475775194985,
+    "sinr_samples": 11282,
+    "est_30_wall_s": 1707.6524999999997,
+    "est_30_csv_bytes": 204659025.0,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "antenna-1x1": {
+    "seconds": 48.2411,
+    "rss_mib": 243.23046875,
+    "measurements": 40950,
+    "connected": 50,
+    "rx_flows": 50,
+    "accepted_tx_bytes": 3242400,
+    "rx_bytes": 2950800,
+    "end_delivery_pct": 91.00666173205033,
+    "nominal_dl_bps": 40000000.0,
+    "handover_starts": 20,
+    "warmup_handover_starts": 12,
+    "evaluation_handover_starts": 8,
+    "files": {
+      "traffic-demand.csv": 2060,
+      "connections.csv": 851,
+      "cells.csv": 843,
+      "handover-duration.csv": 780,
+      "qos.csv": 3743,
+      "grid.csv": 6208442,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 1288369,
+      "handover-success.csv": 375,
+      "handover-start.csv": 445,
+      "summary.csv": 243,
+      "rrc-measurements.csv": 1769,
+      "dl-sinr.csv": 408813,
+      "ping-pong.csv": 73,
+      "traffic.csv": 933,
+      "packet-rx.csv": 108255,
+      "measurements.csv": 5378074
+    },
+    "grid_rows": 40950,
+    "load": {
+      "pooled_pct": 6.779541446208113,
+      "cells_pct": {
+        "1": 14.666666666666666,
+        "2": 14.092592592592593,
+        "3": 2.037037037037037,
+        "4": 10.453703703703704,
+        "5": 3.888888888888889,
+        "6": 1.6481481481481481,
+        "7": 6.0092592592592595,
+        "8": 4.601851851851852,
+        "9": 2.7314814814814814,
+        "10": 1.4814814814814814,
+        "11": 5.296296296296297,
+        "12": 5.777777777777778,
+        "13": 12.407407407407407,
+        "14": 5.37962962962963,
+        "15": 7.37037037037037,
+        "16": 13.787037037037036,
+        "17": 9.462962962962964,
+        "18": 3.111111111111111,
+        "19": 10.675925925925926,
+        "20": 7.4907407407407405,
+        "21": 0.0
+      }
+    },
+    "serving_rsrp_dbm": -85.45202333175,
+    "serving_rsrq_db": -11.989907614100002,
+    "neighbor_rsrp_dbm": -122.4665268395,
+    "sinr_db": 20.14073455845,
+    "sinr_samples": 2918,
+    "est_30_wall_s": 1809.0412500000002,
+    "est_30_csv_bytes": 502653412.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  },
+  "antenna-2x2": {
+    "seconds": 53.6283,
+    "rss_mib": 245.671875,
+    "measurements": 40950,
+    "connected": 50,
+    "rx_flows": 50,
+    "accepted_tx_bytes": 3242400,
+    "rx_bytes": 2881200,
+    "end_delivery_pct": 88.860103626943,
+    "nominal_dl_bps": 40000000.0,
+    "handover_starts": 22,
+    "warmup_handover_starts": 16,
+    "evaluation_handover_starts": 6,
+    "files": {
+      "traffic-demand.csv": 2060,
+      "connections.csv": 851,
+      "cells.csv": 843,
+      "handover-duration.csv": 856,
+      "qos.csv": 3754,
+      "grid.csv": 6209161,
+      "handover-error.csv": 23,
+      "prb-slots.csv": 1290254,
+      "handover-success.csv": 412,
+      "handover-start.csv": 489,
+      "summary.csv": 243,
+      "rrc-measurements.csv": 2025,
+      "dl-sinr.csv": 422269,
+      "ping-pong.csv": 73,
+      "traffic.csv": 933,
+      "packet-rx.csv": 105899,
+      "measurements.csv": 5378552
+    },
+    "grid_rows": 40950,
+    "load": {
+      "pooled_pct": 9.361992945326278,
+      "cells_pct": {
+        "1": 19.88888888888889,
+        "2": 38.629629629629626,
+        "3": 0.0,
+        "4": 8.13888888888889,
+        "5": 5.185185185185185,
+        "6": 1.7222222222222223,
+        "7": 6.62037037037037,
+        "8": 4.87962962962963,
+        "9": 4.416666666666667,
+        "10": 3.111111111111111,
+        "11": 8.972222222222221,
+        "12": 7.407407407407407,
+        "13": 21.962962962962962,
+        "14": 2.1481481481481484,
+        "15": 2.6203703703703702,
+        "16": 15.13888888888889,
+        "17": 6.074074074074074,
+        "18": 0.0,
+        "19": 24.416666666666668,
+        "20": 8.88888888888889,
+        "21": 6.37962962962963
+      }
+    },
+    "serving_rsrp_dbm": -89.8138726931,
+    "serving_rsrq_db": -12.24783464205,
+    "neighbor_rsrp_dbm": -123.646719313,
+    "sinr_db": 15.182050138400001,
+    "sinr_samples": 3688,
+    "est_30_wall_s": 2011.0612500000002,
+    "est_30_csv_bytes": 503201137.5,
+    "targets": {
+      "100": {
+        "anchors": 1100,
+        "before_stop": 850,
+        "exact_pairs": 850
+      },
+      "200": {
+        "anchors": 1100,
+        "before_stop": 600,
+        "exact_pairs": 600
+      },
+      "500": {
+        "anchors": 1100,
+        "before_stop": 0,
+        "exact_pairs": 0
+      }
+    }
+  }
+}

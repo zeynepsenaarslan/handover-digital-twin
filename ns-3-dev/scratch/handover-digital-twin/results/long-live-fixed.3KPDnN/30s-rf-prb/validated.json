@@ -1,0 +1,129 @@
+{
+  "eval_start_s": 2.0,
+  "duration_s": 30.0,
+  "ipc": {
+    "ok": 1499
+  },
+  "commands": 782,
+  "external_events": {
+    "applied": 782,
+    "started": 782,
+    "completed": 782
+  },
+  "commands_with_failure_trace": 0,
+  "connected_ues": 50,
+  "connected_before_eval": 50,
+  "first_connection_latest_sim_ms": 18.535713,
+  "simulator_resource_summary": {
+    "measurement_ms": "20",
+    "wall_seconds": "1998.11",
+    "peak_rss_kib": "296924",
+    "measurements": "1573950",
+    "neighbor_measurements": "1499004",
+    "neighbor_fraction": "0.952383",
+    "connected_ues": "50",
+    "flows": "50",
+    "receiving_flows": "50",
+    "ho_start": "782",
+    "ho_success": "782",
+    "ho_error": "0",
+    "min_route_distance_m": "10.0191"
+  },
+  "starts": 782,
+  "successes": 782,
+  "ue_failure_events": 0,
+  "ping_pongs": 156,
+  "observed_completed_stays_le_1s": 422,
+  "stays_right_censored_at_stop": 18,
+  "nearest_site_crossings": 80,
+  "ues_crossing": 27,
+  "geometric_los_samples": {
+    "LOS": 1268769,
+    "NLOS": 201231
+  },
+  "geometric_los_transitions": 1837,
+  "route_length_m": {
+    "n": 50,
+    "median": 397.15939527751203,
+    "p95": 530.2775149155922
+  },
+  "evaluation_goodput_mbps": 71.244,
+  "packet_delay_ms": {
+    "n": 207795,
+    "median": 9.043507,
+    "p95": 153.30434219999998
+  },
+  "allocated_prb_ratio_by_cell": {
+    "1": 0.5301376283739989,
+    "2": 0.44983324889583726,
+    "3": 0.5061774546560093,
+    "4": 0.4865946698525884,
+    "5": 0.4149268225012138,
+    "6": 0.6745544869925011,
+    "7": 0.09368659121090984,
+    "8": 0.25961191519930776,
+    "9": 0.4769523985894735,
+    "10": 0.07921779686563271,
+    "11": 0.37779172948900275,
+    "12": 0.35623397104034915,
+    "13": 0.21455225406651365,
+    "14": 0.6861409564841219,
+    "15": 0.13587009503191821,
+    "16": 0.463643418963043,
+    "17": 0.2772261837682398,
+    "18": 0.051660076763012076,
+    "19": 0.4704088058156789,
+    "20": 0.47714986096538486,
+    "21": 0.12447616707451302
+  },
+  "total_tx_packets": 312430,
+  "total_undelivered_at_stop": 93062,
+  "timing": {
+    "observation_transfer_ms": {
+      "n": 1400,
+      "median": 0.199259,
+      "p95": 0.23530745000000003
+    },
+    "feature_ms": {
+      "n": 1400,
+      "median": 10.709802,
+      "p95": 12.2718866
+    },
+    "model_ms": {
+      "n": 1400,
+      "median": 5.253281,
+      "p95": 7.9692281000000005
+    },
+    "decision_ms": {
+      "n": 1400,
+      "median": 1.0493715,
+      "p95": 1.285017
+    },
+    "response_transfer_ms": {
+      "n": 1400,
+      "median": 0.06579,
+      "p95": 0.39980830000000006
+    },
+    "serving_age_ms": {
+      "n": 753,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "candidate_age_ms": {
+      "n": 753,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "scheduled_application_sim_ms": {
+      "n": 782,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "handover_sim_ms": {
+      "n": 782,
+      "median": 3.535552,
+      "p95": 3.5355519999999996
+    }
+  },
+  "run_file_bytes": 695475112
+}

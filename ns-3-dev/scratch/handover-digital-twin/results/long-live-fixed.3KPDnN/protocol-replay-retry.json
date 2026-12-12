@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "mode": "recorded-ns3-command-replay",
+  "ns3": {
+    "run": "<ÖZGÜN_PROJE>/ns-3-dev/scratch/handover-digital-twin/results/long-live-fixed.3KPDnN/10s-a3",
+    "command_trace_sha256": "c9dcd533527035cd5e44ac4eefec05e0b015d3798e0eab2a8341d658d4fe3a64",
+    "observation_id": 113,
+    "decision_id": 8,
+    "imsi": 45,
+    "source_cell": 12,
+    "target_cell": 1,
+    "decision_sim_ns": 2260000000,
+    "application_sim_ns": 2260000000,
+    "events_sim_ns": [
+      {
+        "event": "applied",
+        "time_ns": 2260000000
+      },
+      {
+        "event": "started",
+        "time_ns": 2260000161
+      },
+      {
+        "event": "completed",
+        "time_ns": 2263535713
+      }
+    ]
+  },
+  "lab": {
+    "run": "<ÖZGÜN_PROJE>/ns-3-dev/scratch/handover-digital-twin/results/long-live-fixed.3KPDnN/protocol-replay-retry",
+    "ue": 1,
+    "source_gnb": "000008",
+    "target_gnb": "000009",
+    "target_ue_state": {
+      "ue": 1,
+      "state": "registered",
+      "gnb": "000009",
+      "connected": true,
+      "ready": true,
+      "active_pdu_sessions": [
+        1
+      ]
+    },
+    "target_attached": true,
+    "target_user_plane_observed": true,
+    "ipc_command_begin_monotonic_ns": 154971898768403,
+    "ipc_command_end_monotonic_ns": 154972000254152,
+    "ipc_command_begin_unix_ns": 1797042654324702781,
+    "ngap_capture_unix_seconds": {
+      "HandoverRequired": [
+        "1797042654.325598570",
+        "198.51.100.2",
+        "198.51.100.1"
+      ],
+      "HandoverRequest": [
+        "1797042654.327171475",
+        "198.51.100.1",
+        "198.51.100.3"
+      ],
+      "HandoverRequestAcknowledge": [
+        "1797042654.327415362",
+        "198.51.100.3",
+        "198.51.100.1"
+      ],
+      "HandoverCommand": [
+        "1797042654.328315481",
+        "198.51.100.1",
+        "198.51.100.2"
+      ],
+      "HandoverNotify": [
+        "1797042654.530013557",
+        "198.51.100.3",
+        "198.51.100.1"
+      ]
+    },
+    "n2_preparation_ms": 2.716911,
+    "n2_emulated_execution_ms": 201.698076,
+    "notify_to_first_target_dl_ms": 10.536804,
+    "n3_paths": [
+      {
+        "src": "198.51.100.2",
+        "dst": "198.51.100.1",
+        "teid": "0x00000aff",
+        "packets": 82
+      },
+      {
+        "src": "198.51.100.1",
+        "dst": "198.51.100.2",
+        "teid": "0x00000001",
+        "packets": 101
+      },
+      {
+        "src": "198.51.100.3",
+        "dst": "198.51.100.1",
+        "teid": "0x00000aff",
+        "packets": 148
+      },
+      {
+        "src": "198.51.100.1",
+        "dst": "198.51.100.3",
+        "teid": "0x00000001",
+        "packets": 129
+      }
+    ],
+    "udp_sent": 230,
+    "udp_replies": 230,
+    "pcap": "<ÖZGÜN_PROJE>/ns-3-dev/scratch/handover-digital-twin/results/long-live-fixed.3KPDnN/protocol-replay-retry/n2-n3.pcap"
+  }
+}

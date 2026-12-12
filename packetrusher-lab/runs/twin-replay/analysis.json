@@ -1,0 +1,144 @@
+{
+  "ngap": {
+    "HandoverRequired": [
+      "1796991159.205704617",
+      "198.51.100.2",
+      "198.51.100.1"
+    ],
+    "HandoverRequest": [
+      "1796991159.207810958",
+      "198.51.100.1",
+      "198.51.100.3"
+    ],
+    "HandoverRequestAcknowledge": [
+      "1796991159.208262341",
+      "198.51.100.3",
+      "198.51.100.1"
+    ],
+    "HandoverCommand": [
+      "1796991159.209795914",
+      "198.51.100.1",
+      "198.51.100.2"
+    ],
+    "HandoverNotify": [
+      "1796991159.410163377",
+      "198.51.100.3",
+      "198.51.100.1"
+    ]
+  },
+  "n2_preparation_ms": 4.091297,
+  "n2_resource_allocation_ms": 0.451383,
+  "n2_emulated_execution_ms": 200.367463,
+  "notify_to_first_target_dl_ms": 5.815187,
+  "between_last_source_dl_first_target_dl_ms": 10.176629,
+  "between_last_source_ul_first_target_ul_ms": 10.245144,
+  "command_rtt_ms": 101.973097,
+  "n3_paths": [
+    {
+      "src": "198.51.100.2",
+      "dst": "198.51.100.1",
+      "teid": "0x0000010a",
+      "packets": 76
+    },
+    {
+      "src": "198.51.100.1",
+      "dst": "198.51.100.2",
+      "teid": "0x00000001",
+      "packets": 95
+    },
+    {
+      "src": "198.51.100.3",
+      "dst": "198.51.100.1",
+      "teid": "0x0000010a",
+      "packets": 156
+    },
+    {
+      "src": "198.51.100.1",
+      "dst": "198.51.100.3",
+      "teid": "0x00000001",
+      "packets": 137
+    }
+  ],
+  "udp_sent": 232,
+  "udp_replies": 232,
+  "udp_missing_sequences": [],
+  "udp_median_rtt_ms": 1.210348,
+  "udp_max_gap_ms": 12.337377,
+  "udp_gap_at_dl_switch_ms": 10.152674,
+  "udp_replies_after_switch": 137,
+  "sampled_total_peak_rss_mib": 402.07421875,
+  "process_usage": {
+    "dn-namespace": {
+      "peak_sampled_rss_mib": 7.38,
+      "cpu_seconds": 0.0
+    },
+    "echo": {
+      "peak_sampled_rss_mib": 35.8,
+      "cpu_seconds": 0.15
+    },
+    "ran-namespace": {
+      "peak_sampled_rss_mib": 7.16,
+      "cpu_seconds": 0.0
+    },
+    "mongo": {
+      "peak_sampled_rss_mib": 178.05,
+      "cpu_seconds": 0.41
+    },
+    "nrf": {
+      "peak_sampled_rss_mib": 12.77,
+      "cpu_seconds": 0.04
+    },
+    "scp": {
+      "peak_sampled_rss_mib": 13.7,
+      "cpu_seconds": 0.08
+    },
+    "udr": {
+      "peak_sampled_rss_mib": 20.45,
+      "cpu_seconds": 0.01
+    },
+    "udm": {
+      "peak_sampled_rss_mib": 13.34,
+      "cpu_seconds": 0.01
+    },
+    "ausf": {
+      "peak_sampled_rss_mib": 12.53,
+      "cpu_seconds": 0.01
+    },
+    "nssf": {
+      "peak_sampled_rss_mib": 12.25,
+      "cpu_seconds": 0.0
+    },
+    "bsf": {
+      "peak_sampled_rss_mib": 12.39,
+      "cpu_seconds": 0.0
+    },
+    "pcf": {
+      "peak_sampled_rss_mib": 21.01,
+      "cpu_seconds": 0.01
+    },
+    "upf": {
+      "peak_sampled_rss_mib": 14.26,
+      "cpu_seconds": 0.06
+    },
+    "smf": {
+      "peak_sampled_rss_mib": 28.07,
+      "cpu_seconds": 0.05
+    },
+    "amf": {
+      "peak_sampled_rss_mib": 43.7,
+      "cpu_seconds": 0.03
+    },
+    "pcap": {
+      "peak_sampled_rss_mib": 36.19,
+      "cpu_seconds": 0.1
+    },
+    "packet": {
+      "peak_sampled_rss_mib": 19.57,
+      "cpu_seconds": 0.11
+    },
+    "probe": {
+      "peak_sampled_rss_mib": 36.46,
+      "cpu_seconds": 0.18
+    }
+  }
+}

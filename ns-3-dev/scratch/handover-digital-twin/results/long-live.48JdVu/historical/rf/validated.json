@@ -1,0 +1,107 @@
+{
+  "eval_start_s": 0.12,
+  "duration_s": 0.8,
+  "ipc": {
+    "ok": 39
+  },
+  "commands": 21,
+  "external_events": {
+    "applied": 21,
+    "started": 21,
+    "completed": 21
+  },
+  "starts": 21,
+  "successes": 21,
+  "ue_failure_events": 0,
+  "ping_pongs": 0,
+  "observed_completed_stays_le_1s": 1,
+  "stays_right_censored_at_stop": 20,
+  "nearest_site_crossings": 3,
+  "ues_crossing": 3,
+  "geometric_los_samples": {},
+  "geometric_los_transitions": 0,
+  "route_length_m": {
+    "n": 50,
+    "median": 7.8584932242014265,
+    "p95": 12.691997512329722
+  },
+  "evaluation_goodput_mbps": 32.32941176470588,
+  "packet_delay_ms": {
+    "n": 2290,
+    "median": 2.890411,
+    "p95": 132.56942155000002
+  },
+  "allocated_prb_ratio_by_cell": {
+    "1": 0.2045955882352941,
+    "2": 0.44871323529411766,
+    "3": 0.25330882352941175,
+    "4": 0.2610906862745098,
+    "5": 0.08688725490196078,
+    "6": 0.317953431372549,
+    "7": 0.08229166666666667,
+    "8": 0.2583946078431373,
+    "9": 0.10006127450980393,
+    "10": 0.04724264705882353,
+    "11": 0.15637254901960784,
+    "12": 0.05379901960784314,
+    "13": 0.35949754901960784,
+    "14": 0.3431372549019608,
+    "15": 0.08272058823529412,
+    "16": 0.40324754901960785,
+    "17": 0.06881127450980393,
+    "18": 0.15410539215686275,
+    "19": 0.6036764705882353,
+    "20": 0.35232843137254904,
+    "21": 0.2025735294117647
+  },
+  "total_tx_packets": 2702,
+  "total_undelivered_at_stop": 412,
+  "timing": {
+    "observation_transfer_ms": {
+      "n": 34,
+      "median": 0.214414,
+      "p95": 0.23129795
+    },
+    "feature_ms": {
+      "n": 34,
+      "median": 9.583187500000001,
+      "p95": 9.995399850000002
+    },
+    "decision_ms": {
+      "n": 34,
+      "median": 0.8176715,
+      "p95": 0.92761585
+    },
+    "model_ms": {
+      "n": 33,
+      "median": 5.335066,
+      "p95": 5.8967896
+    },
+    "response_transfer_ms": {
+      "n": 34,
+      "median": 0.067048,
+      "p95": 0.20230649999999997
+    },
+    "serving_age_ms": {
+      "n": 20,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "candidate_age_ms": {
+      "n": 20,
+      "median": 20.0,
+      "p95": 20.0
+    },
+    "scheduled_application_sim_ms": {
+      "n": 21,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "handover_sim_ms": {
+      "n": 21,
+      "median": 2.035552,
+      "p95": 2.035552
+    }
+  },
+  "run_file_bytes": 16282862
+}
