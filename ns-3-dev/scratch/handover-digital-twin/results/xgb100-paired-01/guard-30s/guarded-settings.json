@@ -1,0 +1,23 @@
+{
+  "delay_ms": 100,
+  "calibration": {
+    "model": "${PROJECT_ROOT}/results/xgb100-paired-01/xgboost-100.pkl",
+    "horizon_ms": 100,
+    "upper_residual_q95_db": 11.1797294078373,
+    "calibration_split": "validation",
+    "validation_samples": 28200,
+    "limitation": "validation reused for early stopping and calibration",
+    "best_iteration": 126
+  },
+  "forecast_horizon_ms": 100,
+  "protocol_horizon_plan": null,
+  "legacy_evidence_column_actual_horizon_ms": 100,
+  "load_weight": 2.0,
+  "min_radio_margin_db": 1.0,
+  "serving_safety_bypass_dbm": -95,
+  "strong_margin_bypass_db": 10,
+  "max_defer_ms": 500,
+  "reverse_window_ms": 500,
+  "forecast_reference": "decision_barrier",
+  "rf_additive_bonus": false
+}

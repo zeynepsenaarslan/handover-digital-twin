@@ -1,0 +1,6 @@
+{
+  "policy": "rf-prb",
+  "model": "${PROJECT_ROOT}/results/xgb100-paired-01/xgboost-100.pkl",
+  "scenario": "--sites=7 --sectors=3 --ues=50 --evaluationStart=2 --trafficStart=0.15 --packetSize=1200 --packetIntervalMs=75 --directional=1 --downtilt=6 --srs=0 --gnbRows=2 --gnbColumns=2 --seed=1 --minSpeed=10 --maxSpeed=20 --condition=Buildings --buildingsFile=${PROJECT_ROOT}/validation-buildings.csv --trafficDemandFile=${PROJECT_ROOT}/results/pilot-prep.0RSRSf/uneven-demand.csv --duration=30 --twinTimeoutMs=2000 '--tddPattern=DL|DL|DL|DL|UL|' --twinDelayMs=100",
+  "phy_timestamp_ewma": true
+}

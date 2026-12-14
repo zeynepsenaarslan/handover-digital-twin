@@ -1,0 +1,34 @@
+{
+  "feature_order": [
+    "speed_mps",
+    "serving_rsrp",
+    "candidate_rsrp",
+    "delta_rsrp",
+    "serving_lag_20",
+    "candidate_lag_20",
+    "delta_lag_20",
+    "serving_lag_40",
+    "candidate_lag_40",
+    "delta_lag_40",
+    "serving_lag_100",
+    "candidate_lag_100",
+    "delta_lag_100",
+    "delta_change_20"
+  ],
+  "horizon_ms": 100,
+  "complete_feature_rows": 6450,
+  "verified_live_predictions": 6450,
+  "maximum_prediction_difference_db": 0.0,
+  "guard_proposals": 24,
+  "guard_proposals_with_forecast": 24,
+  "guard_reasons": {
+    "connectivity_safety_bypass": 17,
+    "forecast_upper_bound_pass": 5,
+    "defer_reversal": 2
+  },
+  "ipc_status": {
+    "ok": 47,
+    "beyond_stop": 2
+  },
+  "missing_handling": "Live twin excludes any row with a missing required feature; XGBoost itself can consume missing values."
+}

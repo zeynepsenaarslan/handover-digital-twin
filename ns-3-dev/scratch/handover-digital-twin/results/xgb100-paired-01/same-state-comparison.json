@@ -1,0 +1,25 @@
+{
+  "source": "${PROJECT_ROOT}/results/guarded-experiment-01/pilot-30s-guard-100",
+  "proposals": 688,
+  "matched_complete_proposals": 675,
+  "scope": "Same recorded RF closed-loop states. Counterfactual gate comparison only, not closed-loop outcomes.",
+  "counts": {
+    "rf_upper_negative": 0,
+    "xgb_upper_negative": 0,
+    "different_risk_gate": 0,
+    "different_gate_without_bypass_or_reversal": 0
+  },
+  "rf_quantile_db": 11.393933908937004,
+  "xgboost_quantile_db": 11.1797294078373,
+  "latency": {
+    "RF": {
+      "single_p50_ms": 4.0106535,
+      "batch_150_p50_ms": 4.633291
+    },
+    "XGBoost": {
+      "single_p50_ms": 0.1747785,
+      "batch_150_p50_ms": 0.32221449999999996
+    }
+  },
+  "mean_abs_prediction_difference_db": 1.8954108506657192
+}

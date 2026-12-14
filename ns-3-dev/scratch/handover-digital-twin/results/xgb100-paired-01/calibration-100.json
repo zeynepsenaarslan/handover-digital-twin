@@ -1,0 +1,9 @@
+{
+  "model": "${PROJECT_ROOT}/results/xgb100-paired-01/xgboost-100.pkl",
+  "horizon_ms": 100,
+  "upper_residual_q95_db": 11.1797294078373,
+  "calibration_split": "validation",
+  "validation_samples": 28200,
+  "limitation": "validation reused for early stopping and calibration",
+  "best_iteration": 126
+}

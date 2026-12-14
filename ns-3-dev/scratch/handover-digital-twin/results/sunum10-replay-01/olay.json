@@ -1,0 +1,71 @@
+{
+  "decision": {
+    "time_ns": "2260000000",
+    "imsi": "21",
+    "source_cell": "3",
+    "target_cell": "14",
+    "serving_dbm": "-75.5424013027",
+    "candidate_dbm": "-72.833681529",
+    "serving_age_ms": "20.0",
+    "candidate_age_ms": "20.0",
+    "serving_prb": "0.7216117216117216",
+    "target_prb": "0.004807692307692308",
+    "forecast_db": "2.228038733791226",
+    "upper_db": "13.621972642728231",
+    "recent_reverse": "0",
+    "safety_bypass": "0",
+    "outcome": "trigger"
+  },
+  "events": [
+    {
+      "decision_id": "1",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2360000000",
+      "imsi": "21",
+      "source_cell": "3",
+      "target_cell": "14",
+      "event": "applied",
+      "detail": "",
+      "trace_cell": "",
+      "ue_cell": "3",
+      "ue_rnti": "1",
+      "ue_state": "CONNECTED_NORMALLY",
+      "since_applied_ns": "0",
+      "since_start_ns": ""
+    },
+    {
+      "decision_id": "1",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2360000161",
+      "imsi": "21",
+      "source_cell": "3",
+      "target_cell": "14",
+      "event": "started",
+      "detail": "ue_rrc",
+      "trace_cell": "3",
+      "ue_cell": "3",
+      "ue_rnti": "1",
+      "ue_state": "CONNECTED_HANDOVER",
+      "since_applied_ns": "161",
+      "since_start_ns": "0"
+    },
+    {
+      "decision_id": "1",
+      "decision_time_ns": "2260000000",
+      "event_time_ns": "2363535713",
+      "imsi": "21",
+      "source_cell": "3",
+      "target_cell": "14",
+      "event": "completed",
+      "detail": "ue_rrc",
+      "trace_cell": "14",
+      "ue_cell": "14",
+      "ue_rnti": "2",
+      "ue_state": "CONNECTED_NORMALLY",
+      "since_applied_ns": "3535713",
+      "since_start_ns": "3535552"
+    }
+  ],
+  "snapshot_before_ns": 2340000000,
+  "snapshot_after_ns": 2380000000
+}

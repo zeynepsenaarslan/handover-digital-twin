@@ -1,0 +1,349 @@
+{
+  "route_validation": {
+    "samples": 74950,
+    "max_position_difference_m": 0.0,
+    "max_velocity_difference_mps": 0.0,
+    "tolerance_m": 1e-06,
+    "tolerance_mps": 1e-06
+  },
+  "configuration_differences": {},
+  "results": {
+    "A3": {
+      "run": "${PROJECT_ROOT}/results/guarded-experiment-01/pilot-30s-a3-100",
+      "evaluation_start_s": 2.0,
+      "stop_s": 30.0,
+      "ipc_status": {
+        "ok": 1497,
+        "beyond_stop": 2
+      },
+      "commands": 640,
+      "external_events": {
+        "applied": 640,
+        "started": 640,
+        "completed": 640
+      },
+      "completed_handover": 640,
+      "failure_traces": 0,
+      "ping_pong": 90,
+      "goodput_mbps": 71.51554285714286,
+      "packet_delay_mean_ms": 45.17479880903891,
+      "packet_delay_p95_ms": 164.115757,
+      "received_packets_eval": 208587,
+      "rx_gap_ge_100ms_count": 2556,
+      "rx_gap_max_ms": 811.0,
+      "rx_gap_note": "between observed packets, censored at window edges; not an RLF or interruption attribution",
+      "total_flow_tx": 312430,
+      "total_flow_rx": 220160,
+      "whole_run_delivery_ratio": 0.7046698460455142,
+      "prb_symbol_allocation_ratio": 0.32970887442868696,
+      "wall_seconds": 2230.72,
+      "peak_rss_kib": 299220,
+      "timing": {
+        "observation_transfer_ms": {
+          "count": 1400,
+          "p50_ms": 0.19416,
+          "p95_ms": 0.230198
+        },
+        "feature_ms": {
+          "count": 1400,
+          "p50_ms": 10.409897,
+          "p95_ms": 12.792277
+        },
+        "model_ms": null,
+        "decision_ms": {
+          "count": 1400,
+          "p50_ms": 0.9320725000000001,
+          "p95_ms": 1.206724
+        },
+        "decision_to_scheduled_application_sim_ms": {
+          "count": 640,
+          "p50_ms": 100.0,
+          "p95_ms": 100.0
+        },
+        "command_transfer_wall_ms": {
+          "count": 1400,
+          "p50_ms": 0.061949,
+          "p95_ms": 0.076686
+        },
+        "handover_execution_sim_ms": {
+          "count": 640,
+          "p50_ms": 3.535552,
+          "p95_ms": 3.535552
+        },
+        "candidate_measurement_age_sim_ms": {
+          "count": 628,
+          "p50_ms": 20.0,
+          "p95_ms": 20.0
+        }
+      },
+      "flow_end_note": "undelivered includes packets in flight or queued at stop",
+      "started_handover": 640,
+      "twin_processing_wall_ms": {
+        "p50": 11.397672499999999,
+        "p95": 13.902831
+      },
+      "cell_prb_mean": 0.3209745444435085,
+      "cell_prb_max": 0.6955247855271187,
+      "ping_pong_ratio": 0.140625
+    },
+    "RF+PRB": {
+      "run": "${PROJECT_ROOT}/results/guarded-experiment-01/pilot-30s-rf-prb-100",
+      "evaluation_start_s": 2.0,
+      "stop_s": 30.0,
+      "ipc_status": {
+        "ok": 1498,
+        "beyond_stop": 1
+      },
+      "commands": 749,
+      "external_events": {
+        "applied": 749,
+        "started": 749,
+        "completed": 749
+      },
+      "completed_handover": 749,
+      "failure_traces": 0,
+      "ping_pong": 120,
+      "goodput_mbps": 71.63005714285714,
+      "packet_delay_mean_ms": 41.819511045361644,
+      "packet_delay_p95_ms": 159.57804,
+      "received_packets_eval": 208921,
+      "rx_gap_ge_100ms_count": 2502,
+      "rx_gap_max_ms": 1835.0,
+      "rx_gap_note": "between observed packets, censored at window edges; not an RLF or interruption attribution",
+      "total_flow_tx": 312430,
+      "total_flow_rx": 220494,
+      "whole_run_delivery_ratio": 0.7057388855103544,
+      "prb_symbol_allocation_ratio": 0.361722060857965,
+      "wall_seconds": 2248.88,
+      "peak_rss_kib": 298524,
+      "timing": {
+        "observation_transfer_ms": {
+          "count": 1400,
+          "p50_ms": 0.1977565,
+          "p95_ms": 0.233271
+        },
+        "feature_ms": {
+          "count": 1400,
+          "p50_ms": 11.5056725,
+          "p95_ms": 13.15131
+        },
+        "model_ms": {
+          "count": 1400,
+          "p50_ms": 5.5633745,
+          "p95_ms": 8.105679
+        },
+        "decision_ms": {
+          "count": 1400,
+          "p50_ms": 1.237349,
+          "p95_ms": 1.485671
+        },
+        "decision_to_scheduled_application_sim_ms": {
+          "count": 749,
+          "p50_ms": 100.0,
+          "p95_ms": 100.0
+        },
+        "command_transfer_wall_ms": {
+          "count": 1400,
+          "p50_ms": 0.069283,
+          "p95_ms": 0.081645
+        },
+        "handover_execution_sim_ms": {
+          "count": 749,
+          "p50_ms": 3.535552,
+          "p95_ms": 3.535552
+        },
+        "candidate_measurement_age_sim_ms": {
+          "count": 715,
+          "p50_ms": 20.0,
+          "p95_ms": 20.0
+        }
+      },
+      "flow_end_note": "undelivered includes packets in flight or queued at stop",
+      "started_handover": 749,
+      "twin_processing_wall_ms": {
+        "p50": 18.409097000000003,
+        "p95": 21.134428
+      },
+      "cell_prb_mean": 0.3563227274294044,
+      "cell_prb_max": 0.6485019184627089,
+      "ping_pong_ratio": 0.1602136181575434
+    },
+    "Guarded RF": {
+      "run": "${PROJECT_ROOT}/results/guarded-experiment-01/pilot-30s-guard-100",
+      "evaluation_start_s": 2.0,
+      "stop_s": 30.0,
+      "ipc_status": {
+        "ok": 1495,
+        "beyond_stop": 4
+      },
+      "commands": 629,
+      "external_events": {
+        "applied": 629,
+        "started": 629,
+        "completed": 629
+      },
+      "completed_handover": 629,
+      "failure_traces": 0,
+      "ping_pong": 78,
+      "goodput_mbps": 72.84137142857143,
+      "packet_delay_mean_ms": 46.67027140084442,
+      "packet_delay_p95_ms": 164.274929,
+      "received_packets_eval": 212454,
+      "rx_gap_ge_100ms_count": 2589,
+      "rx_gap_max_ms": 725.17857,
+      "rx_gap_note": "between observed packets, censored at window edges; not an RLF or interruption attribution",
+      "total_flow_tx": 312430,
+      "total_flow_rx": 224027,
+      "whole_run_delivery_ratio": 0.7170470185321512,
+      "prb_symbol_allocation_ratio": 0.3525855463980464,
+      "wall_seconds": 2308.18,
+      "peak_rss_kib": 298624,
+      "timing": {
+        "observation_transfer_ms": {
+          "count": 1400,
+          "p50_ms": 0.1969885,
+          "p95_ms": 0.229081
+        },
+        "feature_ms": {
+          "count": 1400,
+          "p50_ms": 11.8950775,
+          "p95_ms": 13.734987
+        },
+        "model_ms": {
+          "count": 1400,
+          "p50_ms": 5.7700355000000005,
+          "p95_ms": 8.054206
+        },
+        "decision_ms": {
+          "count": 1400,
+          "p50_ms": 1.3133725,
+          "p95_ms": 1.81274
+        },
+        "decision_to_scheduled_application_sim_ms": {
+          "count": 629,
+          "p50_ms": 100.0,
+          "p95_ms": 100.0
+        },
+        "command_transfer_wall_ms": {
+          "count": 1400,
+          "p50_ms": 0.0668385,
+          "p95_ms": 0.080527
+        },
+        "handover_execution_sim_ms": {
+          "count": 629,
+          "p50_ms": 3.535552,
+          "p95_ms": 3.535552
+        },
+        "candidate_measurement_age_sim_ms": {
+          "count": 620,
+          "p50_ms": 20.0,
+          "p95_ms": 20.0
+        }
+      },
+      "flow_end_note": "undelivered includes packets in flight or queued at stop",
+      "started_handover": 629,
+      "twin_processing_wall_ms": {
+        "p50": 19.113601000000003,
+        "p95": 22.072683
+      },
+      "cell_prb_mean": 0.3439671955327224,
+      "cell_prb_max": 0.6860757298787405,
+      "ping_pong_ratio": 0.12400635930047695,
+      "guard_reasons": {
+        "trigger": 633,
+        "defer_reversal": 55
+      }
+    },
+    "Guarded XGB": {
+      "run": "${PROJECT_ROOT}/results/xgb100-paired-01/guard-30s",
+      "evaluation_start_s": 2.0,
+      "stop_s": 30.0,
+      "ipc_status": {
+        "ok": 1495,
+        "beyond_stop": 4
+      },
+      "commands": 629,
+      "external_events": {
+        "applied": 629,
+        "started": 629,
+        "completed": 629
+      },
+      "completed_handover": 629,
+      "failure_traces": 0,
+      "ping_pong": 78,
+      "goodput_mbps": 72.84137142857143,
+      "packet_delay_mean_ms": 46.67027140084442,
+      "packet_delay_p95_ms": 164.274929,
+      "received_packets_eval": 212454,
+      "rx_gap_ge_100ms_count": 2589,
+      "rx_gap_max_ms": 725.17857,
+      "rx_gap_note": "between observed packets, censored at window edges; not an RLF or interruption attribution",
+      "total_flow_tx": 312430,
+      "total_flow_rx": 224027,
+      "whole_run_delivery_ratio": 0.7170470185321512,
+      "prb_symbol_allocation_ratio": 0.3525855463980464,
+      "wall_seconds": 2226.31,
+      "peak_rss_kib": 296384,
+      "timing": {
+        "observation_transfer_ms": {
+          "count": 1400,
+          "p50_ms": 0.200166,
+          "p95_ms": 0.244027
+        },
+        "feature_ms": {
+          "count": 1400,
+          "p50_ms": 11.5878375,
+          "p95_ms": 14.332054
+        },
+        "model_ms": {
+          "count": 1400,
+          "p50_ms": 0.64827,
+          "p95_ms": 2.932159
+        },
+        "decision_ms": {
+          "count": 1400,
+          "p50_ms": 1.098294,
+          "p95_ms": 1.713634
+        },
+        "decision_to_scheduled_application_sim_ms": {
+          "count": 629,
+          "p50_ms": 100.0,
+          "p95_ms": 100.0
+        },
+        "command_transfer_wall_ms": {
+          "count": 1400,
+          "p50_ms": 0.062613,
+          "p95_ms": 0.084229
+        },
+        "handover_execution_sim_ms": {
+          "count": 629,
+          "p50_ms": 3.535552,
+          "p95_ms": 3.535552
+        },
+        "candidate_measurement_age_sim_ms": {
+          "count": 620,
+          "p50_ms": 20.0,
+          "p95_ms": 20.0
+        }
+      },
+      "flow_end_note": "undelivered includes packets in flight or queued at stop",
+      "started_handover": 629,
+      "twin_processing_wall_ms": {
+        "p50": 13.6357325,
+        "p95": 16.887906
+      },
+      "cell_prb_mean": 0.3439671955327224,
+      "cell_prb_max": 0.6860757298787405,
+      "ping_pong_ratio": 0.12400635930047695,
+      "guard_reasons": {
+        "forecast_upper_bound_pass": 209,
+        "connectivity_safety_bypass": 420,
+        "forecast_unavailable_fallback": 4,
+        "defer_reversal": 55
+      }
+    }
+  },
+  "ping_pong_denominator": "completed handovers in evaluation window",
+  "delivery_note": "whole-run delivery includes packets queued/in flight at stop",
+  "prb_note": "mean and maximum across per-cell evaluation-window allocation ratios"
+}
